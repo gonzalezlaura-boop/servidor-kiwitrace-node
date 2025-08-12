@@ -1,0 +1,14 @@
+{
+  "name": "kiwitrace",
+  "version": "1.0.0",
+  "description": "Servidor backend de kiwitrace",
+  "main": "página.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Laura González",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
